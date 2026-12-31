@@ -4,8 +4,6 @@
 
 ---
 
-`> Independent developer`
-
 Minecraft modding · AI systems · Automation
 
 ---
