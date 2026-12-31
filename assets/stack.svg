@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92" role="img" aria-label="Java, Python, Git">
+<rect width="1000" height="92" rx="4" fill="#0d0e10"/>
+<g stroke="#e6e7e9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g transform="translate(164 20)"><path d="M8 24h34v10c0 8-7 13-17 13S8 42 8 34z M42 27h5c9 0 9 12 0 12h-8 M5 51h41 M25 19c-12-8 12-9 4-18 M34 20c-8-4 9-8 8-13"/></g>
+<path stroke="#45474c" stroke-width="1" d="M333 19v54 M667 19v54"/>
+<g transform="translate(462 19)"><path d="M13 25V13c0-7 5-11 13-11h14c6 0 10 4 10 10v10H27c-6 0-12 5-12 12v8H9c-7 0-10-5-10-12v-4c0-7 4-12 11-12h18 M48 29v11c0 8-5 13-14 13H20c-6 0-10-5-10-11v-9h23c7 0 12-6 12-12v-8h6c7 0 11 5 11 11v5c0 8-5 12-12 12H35"/><circle cx="22" cy="12" r="1.5" fill="#e6e7e9"/><circle cx="40" cy="43" r="1.5" fill="#e6e7e9"/></g>
+<g transform="translate(791 21)"><circle cx="8" cy="5" r="5"/><circle cx="8" cy="46" r="5"/><circle cx="42" cy="10" r="5"/><path d="M8 10v31 M8 31c0-13 34-8 34-16"/><path d="M42 15v7"/></g>
+</g><g fill="#f0f1f2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500"><text x="228" y="54">Java</text><text x="538" y="54">Python</text><text x="851" y="54">Git</text></g></svg>
